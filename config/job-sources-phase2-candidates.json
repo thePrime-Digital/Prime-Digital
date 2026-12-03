@@ -1,0 +1,1216 @@
+{
+  "version": 1,
+  "phase": "GLOBAL_PHASE2",
+  "mode": "CANDIDATE_REGISTRY_ONLY",
+  "createdAt": "2026-11-24T06:15:30.126Z",
+  "sources": [
+    {
+      "company": "HALA",
+      "provider": "greenhouse",
+      "token": "hala",
+      "targetCountries": [
+        "SA",
+        "AE"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/hala",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.124Z",
+      "providerResearch": {
+        "identifiedProvider": "pending-confirmation",
+        "proposedToken": null,
+        "careerBoard": "https://careers.hala.com/",
+        "action": "provider-migration-review",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "Tamara",
+      "provider": "greenhouse",
+      "token": "tamara",
+      "targetCountries": [
+        "SA",
+        "AE",
+        "IN"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/tamara",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Halter",
+      "provider": "ashby",
+      "token": "halter",
+      "targetCountries": [
+        "NZ",
+        "AU",
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/halter",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Airwallex",
+      "provider": "ashby",
+      "token": "airwallex",
+      "targetCountries": [
+        "MY",
+        "SG",
+        "IN"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/airwallex",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Aleph",
+      "provider": "lever",
+      "token": "aleph",
+      "targetCountries": [
+        "QA",
+        "SA"
+      ],
+      "careerBoard": "https://jobs.lever.co/aleph",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Ajax Systems",
+      "provider": "lever",
+      "token": "ajax",
+      "targetCountries": [
+        "MY",
+        "SA"
+      ],
+      "careerBoard": "https://jobs.lever.co/ajax",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Appen",
+      "provider": "lever",
+      "token": "appen",
+      "targetCountries": [
+        "QA",
+        "MY",
+        "SA"
+      ],
+      "careerBoard": "https://jobs.lever.co/appen",
+      "additionalReview": "Contractor and project-based vacancy screening required",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_01",
+      "discoveredAt": "2026-11-24T06:15:30.126Z"
+    },
+    {
+      "company": "Nozomi Networks",
+      "provider": "greenhouse",
+      "token": "nozominetworks",
+      "targetCountries": [
+        "SA",
+        "AE",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/nozominetworks",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.384Z"
+    },
+    {
+      "company": "Jensen Hughes",
+      "provider": "greenhouse",
+      "token": "jensenhughes",
+      "targetCountries": [
+        "SA",
+        "QA",
+        "AE"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/jensenhughes",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Lucid Motors",
+      "provider": "greenhouse",
+      "token": "lucidmotors",
+      "targetCountries": [
+        "SA",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/lucidmotors",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Foodics",
+      "provider": "lever",
+      "token": "foodics",
+      "targetCountries": [
+        "SA",
+        "AE"
+      ],
+      "careerBoard": "https://jobs.lever.co/foodics",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "providerResearch": {
+        "identifiedProvider": "workable",
+        "proposedToken": "foodics",
+        "careerBoard": "https://apply.workable.com/foodics/",
+        "action": "future-provider-integration",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "Tabby",
+      "provider": "greenhouse",
+      "token": "tabby",
+      "targetCountries": [
+        "SA",
+        "AE"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/tabby",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "providerResearch": {
+        "identifiedProvider": "pending-identification",
+        "proposedToken": null,
+        "careerBoard": "https://tabby.sa/en-SA/careers",
+        "action": "provider-research",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "Lean Technologies",
+      "provider": "ashby",
+      "token": "leantechnologies",
+      "targetCountries": [
+        "SA",
+        "AE"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/leantechnologies",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Salla",
+      "provider": "lever",
+      "token": "salla",
+      "targetCountries": [
+        "SA"
+      ],
+      "careerBoard": "https://jobs.lever.co/salla",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Unifonic",
+      "provider": "lever",
+      "token": "unifonic",
+      "targetCountries": [
+        "SA",
+        "AE"
+      ],
+      "careerBoard": "https://jobs.lever.co/unifonic",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Calo",
+      "provider": "ashby",
+      "token": "calo",
+      "targetCountries": [
+        "SA",
+        "QA",
+        "AE"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/calo",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "providerResearch": {
+        "identifiedProvider": "pending-identification",
+        "proposedToken": null,
+        "careerBoard": "https://careers.calo.app/jobs",
+        "action": "provider-research",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "Kitopi",
+      "provider": "lever",
+      "token": "kitopi",
+      "targetCountries": [
+        "SA",
+        "QA",
+        "AE"
+      ],
+      "careerBoard": "https://jobs.lever.co/kitopi",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Xero",
+      "provider": "ashby",
+      "token": "xero",
+      "targetCountries": [
+        "NZ",
+        "AU",
+        "GB"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/xero",
+      "enabled": false,
+      "verificationStatus": "alternative-feed-observed",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "alternative-ats-endpoint-observed",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "previousSource": {
+        "provider": "lever",
+        "token": "xero",
+        "careerBoard": "https://jobs.lever.co/xero"
+      },
+      "ownershipVerified": false,
+      "recoveryEvidence": {
+        "report": "C:\\Users\\Deepanshu\\Desktop\\Prime-Digital-main\\global-job-audit\\phase2-employer-verification-2026-11-24T06-18-00-650Z\\Employer_Board_Recovery-2026-11-24T06-22-49-726Z.json",
+        "observedJobs": 115,
+        "matchingBoardUrls": 115,
+        "checkedAt": "2026-11-24T06:22:46.861Z"
+      }
+    },
+    {
+      "company": "Canva",
+      "provider": "lever",
+      "token": "canva",
+      "targetCountries": [
+        "AU",
+        "NZ",
+        "US"
+      ],
+      "careerBoard": "https://jobs.lever.co/canva",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Rocket Lab",
+      "provider": "greenhouse",
+      "token": "rocketlab",
+      "targetCountries": [
+        "NZ",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/rocketlab",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Partly",
+      "provider": "ashby",
+      "token": "partly",
+      "targetCountries": [
+        "NZ",
+        "AU",
+        "GB"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/partly",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Tracksuit",
+      "provider": "ashby",
+      "token": "tracksuit",
+      "targetCountries": [
+        "NZ",
+        "AU",
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/tracksuit",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "LawVu",
+      "provider": "lever",
+      "token": "lawvu",
+      "targetCountries": [
+        "NZ",
+        "AU"
+      ],
+      "careerBoard": "https://jobs.lever.co/lawvu",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "providerResearch": {
+        "identifiedProvider": "rippling",
+        "proposedToken": null,
+        "careerBoard": "https://ats.rippling.com/lawvu-careers/jobs",
+        "action": "future-provider-integration",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "Education Perfect",
+      "provider": "lever",
+      "token": "educationperfect",
+      "targetCountries": [
+        "NZ",
+        "AU"
+      ],
+      "careerBoard": "https://jobs.lever.co/educationperfect",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "SafetyCulture",
+      "provider": "lever",
+      "token": "safetyculture",
+      "targetCountries": [
+        "AU",
+        "GB",
+        "US"
+      ],
+      "careerBoard": "https://jobs.lever.co/safetyculture",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Culture Amp",
+      "provider": "greenhouse",
+      "token": "cultureamp",
+      "targetCountries": [
+        "AU",
+        "US",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/cultureamp",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Employment Hero",
+      "provider": "lever",
+      "token": "employmenthero",
+      "targetCountries": [
+        "AU",
+        "NZ",
+        "MY"
+      ],
+      "careerBoard": "https://jobs.lever.co/employmenthero",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Grab",
+      "provider": "greenhouse",
+      "token": "grab",
+      "targetCountries": [
+        "MY",
+        "SG"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/grab",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Coda Payments",
+      "provider": "lever",
+      "token": "Coda",
+      "targetCountries": [
+        "MY",
+        "SG"
+      ],
+      "careerBoard": "https://jobs.lever.co/Coda",
+      "enabled": false,
+      "verificationStatus": "alternative-feed-observed",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "corrected-ats-token-feed-observed",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "previousSource": {
+        "provider": "lever",
+        "token": "codapayments",
+        "careerBoard": "https://jobs.lever.co/codapayments"
+      },
+      "ownershipVerified": false,
+      "recoveryEvidence": {
+        "report": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Coda_Recovery_Evidence.json",
+        "observedJobs": 15,
+        "matchingBoardUrls": 15,
+        "duplicateIds": 0,
+        "paginationCompleted": true
+      }
+    },
+    {
+      "company": "Nium",
+      "provider": "lever",
+      "token": "nium",
+      "targetCountries": [
+        "SG",
+        "MY",
+        "IN"
+      ],
+      "careerBoard": "https://jobs.lever.co/nium",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Funding Societies",
+      "provider": "lever",
+      "token": "fundingsocieties",
+      "targetCountries": [
+        "MY",
+        "SG"
+      ],
+      "careerBoard": "https://jobs.lever.co/fundingsocieties",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "providerResearch": {
+        "identifiedProvider": "workable",
+        "proposedToken": "fundingsocieties",
+        "careerBoard": "https://apply.workable.com/fundingsocieties/",
+        "action": "future-provider-integration",
+        "evidenceReport": "global-job-audit/phase2-provider-research-2026-11-24T06-27-15-688Z/Employer_Provider_Backlog.json",
+        "status": "deferred-pending-provider-verification"
+      }
+    },
+    {
+      "company": "MoneyLion",
+      "provider": "greenhouse",
+      "token": "moneylion",
+      "targetCountries": [
+        "MY",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/moneylion",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Fave",
+      "provider": "lever",
+      "token": "fave",
+      "targetCountries": [
+        "MY",
+        "SG"
+      ],
+      "careerBoard": "https://jobs.lever.co/fave",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "ShopBack",
+      "provider": "lever",
+      "token": "shopback-2",
+      "targetCountries": [
+        "MY",
+        "SG",
+        "AU"
+      ],
+      "careerBoard": "https://jobs.lever.co/shopback-2",
+      "enabled": false,
+      "verificationStatus": "alternative-feed-observed",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "corrected-ats-token-feed-observed",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "previousSource": {
+        "provider": "lever",
+        "token": "shopback",
+        "careerBoard": "https://jobs.lever.co/shopback"
+      },
+      "employerCareerWebsite": "https://corporate.shopback.com/careers",
+      "ownershipVerified": false,
+      "recoveryEvidence": {
+        "report": "global-job-audit/phase2-evidence-based-recovery-2026-11-24T06-25-02-412Z/ShopBack_Recovery_Evidence.json",
+        "observedJobs": 67,
+        "matchingBoardUrls": 67,
+        "duplicateIds": 0,
+        "paginationCompleted": true
+      }
+    },
+    {
+      "company": "Carro",
+      "provider": "lever",
+      "token": "carro",
+      "targetCountries": [
+        "MY",
+        "SG",
+        "JP"
+      ],
+      "careerBoard": "https://jobs.lever.co/carro",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "ZALORA",
+      "provider": "lever",
+      "token": "zalora",
+      "targetCountries": [
+        "MY",
+        "SG"
+      ],
+      "careerBoard": "https://jobs.lever.co/zalora",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Luno",
+      "provider": "greenhouse",
+      "token": "luno",
+      "targetCountries": [
+        "MY",
+        "SG",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/luno",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Mercari",
+      "provider": "greenhouse",
+      "token": "mercari",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/mercari",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Woven by Toyota",
+      "provider": "lever",
+      "token": "woven-by-toyota",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://jobs.lever.co/woven-by-toyota",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "SmartNews",
+      "provider": "greenhouse",
+      "token": "smartnews",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/smartnews",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "PayPay",
+      "provider": "greenhouse",
+      "token": "paypay",
+      "targetCountries": [
+        "JP"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/paypay",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Tier IV",
+      "provider": "lever",
+      "token": "tieriv",
+      "targetCountries": [
+        "JP"
+      ],
+      "careerBoard": "https://jobs.lever.co/tieriv",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "LegalOn Technologies",
+      "provider": "greenhouse",
+      "token": "legalontech",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/legalontech",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Ubie",
+      "provider": "ashby",
+      "token": "ubie",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/ubie",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Autify",
+      "provider": "lever",
+      "token": "autify",
+      "targetCountries": [
+        "JP",
+        "US"
+      ],
+      "careerBoard": "https://jobs.lever.co/autify",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Rapyuta Robotics",
+      "provider": "lever",
+      "token": "rapyutarobotics",
+      "targetCountries": [
+        "JP",
+        "IN"
+      ],
+      "careerBoard": "https://jobs.lever.co/rapyutarobotics",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Money Forward",
+      "provider": "greenhouse",
+      "token": "moneyforward",
+      "targetCountries": [
+        "JP"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/moneyforward",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Stripe",
+      "provider": "greenhouse",
+      "token": "stripe",
+      "targetCountries": [
+        "IE",
+        "US",
+        "SG"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/stripe",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Intercom",
+      "provider": "greenhouse",
+      "token": "intercom",
+      "targetCountries": [
+        "IE",
+        "GB",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/intercom",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Personio",
+      "provider": "greenhouse",
+      "token": "personio",
+      "targetCountries": [
+        "IE",
+        "DE",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/personio",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Datadog",
+      "provider": "greenhouse",
+      "token": "datadog",
+      "targetCountries": [
+        "IE",
+        "FR",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/datadog",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Mollie",
+      "provider": "ashby",
+      "token": "mollie",
+      "targetCountries": [
+        "NL",
+        "DE",
+        "FR"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/mollie",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Adyen",
+      "provider": "greenhouse",
+      "token": "adyen",
+      "targetCountries": [
+        "NL",
+        "SG",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/adyen",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Miro",
+      "provider": "ashby",
+      "token": "miro",
+      "targetCountries": [
+        "NL",
+        "GB",
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/miro",
+      "enabled": false,
+      "verificationStatus": "alternative-feed-observed",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "alternative-ats-endpoint-observed",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "previousSource": {
+        "provider": "greenhouse",
+        "token": "miro",
+        "careerBoard": "https://job-boards.greenhouse.io/miro"
+      },
+      "ownershipVerified": false,
+      "recoveryEvidence": {
+        "report": "C:\\Users\\Deepanshu\\Desktop\\Prime-Digital-main\\global-job-audit\\phase2-employer-verification-2026-11-24T06-18-00-650Z\\Employer_Board_Recovery-2026-11-24T06-22-49-726Z.json",
+        "observedJobs": 12,
+        "matchingBoardUrls": 12,
+        "checkedAt": "2026-11-24T06:22:22.567Z"
+      }
+    },
+    {
+      "company": "Back Market",
+      "provider": "ashby",
+      "token": "backmarket",
+      "targetCountries": [
+        "FR",
+        "GB",
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/backmarket",
+      "enabled": false,
+      "verificationStatus": "alternative-feed-observed",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "alternative-ats-endpoint-observed",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z",
+      "previousSource": {
+        "provider": "lever",
+        "token": "backmarket",
+        "careerBoard": "https://jobs.lever.co/backmarket"
+      },
+      "ownershipVerified": false,
+      "recoveryEvidence": {
+        "report": "C:\\Users\\Deepanshu\\Desktop\\Prime-Digital-main\\global-job-audit\\phase2-employer-verification-2026-11-24T06-18-00-650Z\\Employer_Board_Recovery-2026-11-24T06-22-49-726Z.json",
+        "observedJobs": 31,
+        "matchingBoardUrls": 31,
+        "checkedAt": "2026-11-24T06:21:46.950Z"
+      }
+    },
+    {
+      "company": "Dataiku",
+      "provider": "greenhouse",
+      "token": "dataiku",
+      "targetCountries": [
+        "FR",
+        "GB",
+        "US"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/dataiku",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Alan",
+      "provider": "ashby",
+      "token": "alan",
+      "targetCountries": [
+        "FR",
+        "CA"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/alan",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Anthropic",
+      "provider": "greenhouse",
+      "token": "anthropic",
+      "targetCountries": [
+        "US",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/anthropic",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Cloudflare",
+      "provider": "greenhouse",
+      "token": "cloudflare",
+      "targetCountries": [
+        "US",
+        "GB",
+        "SG"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/cloudflare",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Databricks",
+      "provider": "greenhouse",
+      "token": "databricks",
+      "targetCountries": [
+        "US",
+        "IN",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/databricks",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Figma",
+      "provider": "greenhouse",
+      "token": "figma",
+      "targetCountries": [
+        "US",
+        "GB",
+        "JP"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/figma",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Notion",
+      "provider": "ashby",
+      "token": "notion",
+      "targetCountries": [
+        "US",
+        "IE",
+        "JP"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/notion",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Ramp",
+      "provider": "ashby",
+      "token": "ramp",
+      "targetCountries": [
+        "US"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/ramp",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Rippling",
+      "provider": "ashby",
+      "token": "rippling",
+      "targetCountries": [
+        "US",
+        "IN",
+        "IE"
+      ],
+      "careerBoard": "https://jobs.ashbyhq.com/rippling",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Vercel",
+      "provider": "greenhouse",
+      "token": "vercel",
+      "targetCountries": [
+        "US",
+        "GB",
+        "DE"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/vercel",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Coinbase",
+      "provider": "greenhouse",
+      "token": "coinbase",
+      "targetCountries": [
+        "US",
+        "GB",
+        "IE"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/coinbase",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    },
+    {
+      "company": "Scale AI",
+      "provider": "greenhouse",
+      "token": "scaleai",
+      "targetCountries": [
+        "US",
+        "GB"
+      ],
+      "careerBoard": "https://job-boards.greenhouse.io/scaleai",
+      "enabled": false,
+      "verificationStatus": "pending-feed-verification",
+      "approvalStatus": "pending-manual-approval",
+      "sourceEvidence": "unverified-board-hypothesis",
+      "discoveryBatch": "GLOBAL_PHASE2_EMPLOYERS_BATCH_02",
+      "discoveredAt": "2026-11-24T06:16:26.386Z"
+    }
+  ],
+  "updatedAt": "2026-11-24T06:28:22.476Z"
+}

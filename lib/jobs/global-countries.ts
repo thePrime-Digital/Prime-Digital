@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Prime Digital School
  * Global Job Opportunities - Country Registry
  *
@@ -48,6 +48,69 @@ export const GLOBAL_COUNTRIES = [
     name: "Australia",
     shortName: "Australia",
     currency: "AUD",
+    enabled: true,
+  },
+  {
+    code: "US",
+    name: "United States",
+    shortName: "USA",
+    currency: "USD",
+    enabled: true,
+  },
+  {
+    code: "IE",
+    name: "Ireland",
+    shortName: "Ireland",
+    currency: "EUR",
+    enabled: true,
+  },
+  {
+    code: "NL",
+    name: "Netherlands",
+    shortName: "Netherlands",
+    currency: "EUR",
+    enabled: true,
+  },
+  {
+    code: "FR",
+    name: "France",
+    shortName: "France",
+    currency: "EUR",
+    enabled: true,
+  },
+  {
+    code: "JP",
+    name: "Japan",
+    shortName: "Japan",
+    currency: "JPY",
+    enabled: true,
+  },
+  {
+    code: "SA",
+    name: "Saudi Arabia",
+    shortName: "Saudi Arabia",
+    currency: "SAR",
+    enabled: true,
+  },
+  {
+    code: "QA",
+    name: "Qatar",
+    shortName: "Qatar",
+    currency: "QAR",
+    enabled: true,
+  },
+  {
+    code: "MY",
+    name: "Malaysia",
+    shortName: "Malaysia",
+    currency: "MYR",
+    enabled: true,
+  },
+  {
+    code: "NZ",
+    name: "New Zealand",
+    shortName: "New Zealand",
+    currency: "NZD",
     enabled: true,
   },
 ] as const;
